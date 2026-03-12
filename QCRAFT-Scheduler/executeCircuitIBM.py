@@ -126,6 +126,8 @@ class executeCircuitIBM:
                                 creg_name, val = condition.split(')')[0].split(',')
                                 val = int(val.strip())
                                 gate_operation.c_if(creg, val)
+            if 'measure' not in circuit.count_ops():
+                circuit.measure_all()                        
         except Exception as e:
             raise ValueError("Invalid circuit code")
 
