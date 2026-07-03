@@ -1,0 +1,301 @@
+slurmstepd: info: Setting TMPDIR to /scratch/345972. Previous errors about TMPDIR can be discarded
+=== Running circuit-20QBT_16CYC_32GN_1.0P2_0_vq.py.py ===
+Start: Tue Feb  3 12:00:01 CET 2026
+End: Tue Feb  3 12:00:11 CET 2026
+=====================
+=== Running circuit-20QBT_4CYC_8GN_1.0P2_0_vq.py.py ===
+Start: Tue Feb  3 12:00:11 CET 2026
+End: Tue Feb  3 12:00:18 CET 2026
+=====================
+=== Running circuit-20QBT_8CYC_16GN_1.0P2_0_vq.py.py ===
+Start: Tue Feb  3 12:00:18 CET 2026
+End: Tue Feb  3 12:00:27 CET 2026
+=====================
+=== Running circuit-3_17tc_vq.py.py ===
+Start: Tue Feb  3 12:00:27 CET 2026
+End: Tue Feb  3 12:00:36 CET 2026
+=====================
+=== Running circuit-6symd2_vq.py.py ===
+Start: Tue Feb  3 12:00:36 CET 2026
+End: Tue Feb  3 12:00:49 CET 2026
+=====================
+=== Running circuit-Deutsch-Jozsa_qcraft.py.py ===
+Start: Tue Feb  3 12:00:49 CET 2026
+End: Tue Feb  3 12:00:56 CET 2026
+=====================
+=== Running circuit-adder_n10_vq.py.py ===
+Start: Tue Feb  3 12:00:56 CET 2026
+End: Tue Feb  3 12:01:07 CET 2026
+=====================
+=== Running circuit-adder_n13_vq.py.py ===
+Start: Tue Feb  3 12:01:07 CET 2026
+End: Tue Feb  3 12:01:19 CET 2026
+=====================
+=== Running circuit-adder_n16_vq.py.py ===
+Start: Tue Feb  3 12:01:19 CET 2026
+End: Tue Feb  3 12:01:35 CET 2026
+=====================
+=== Running circuit-adder_n4_vq.py.py ===
+Start: Tue Feb  3 12:01:35 CET 2026
+End: Tue Feb  3 12:01:43 CET 2026
+=====================
+=== Running circuit-adder_n7_vq.py.py ===
+Start: Tue Feb  3 12:01:43 CET 2026
+End: Tue Feb  3 12:01:52 CET 2026
+=====================
+=== Running circuit-adder_qcraft.py.py ===
+Start: Tue Feb  3 12:01:52 CET 2026
+End: Tue Feb  3 12:02:00 CET 2026
+=====================
+=== Running circuit-bernstein-vazirani_qcraft.py.py ===
+Start: Tue Feb  3 12:02:00 CET 2026
+End: Tue Feb  3 12:02:08 CET 2026
+=====================
+=== Running circuit-bv_14_vq.py.py ===
+Start: Tue Feb  3 12:02:08 CET 2026
+End: Tue Feb  3 12:02:18 CET 2026
+=====================
+=== Running circuit-bv_2_vq.py.py ===
+Start: Tue Feb  3 12:02:18 CET 2026
+End: Tue Feb  3 12:02:25 CET 2026
+=====================
+=== Running circuit-bv_3_vq.py.py ===
+Start: Tue Feb  3 12:02:25 CET 2026
+End: Tue Feb  3 12:02:33 CET 2026
+=====================
+=== Running circuit-bv_4_vq.py.py ===
+Start: Tue Feb  3 12:02:33 CET 2026
+End: Tue Feb  3 12:02:40 CET 2026
+=====================
+=== Running circuit-bv_5_vq.py.py ===
+Start: Tue Feb  3 12:02:40 CET 2026
+End: Tue Feb  3 12:02:48 CET 2026
+=====================
+=== Running circuit-bv_9_vq.py.py ===
+Start: Tue Feb  3 12:02:48 CET 2026
+End: Tue Feb  3 12:02:57 CET 2026
+=====================
+=== Running circuit-dj_indep_14_mqt.py.py ===
+Start: Tue Feb  3 12:02:57 CET 2026
+End: Tue Feb  3 12:03:07 CET 2026
+=====================
+=== Running circuit-dj_indep_4_mqt.py.py ===
+Start: Tue Feb  3 12:03:07 CET 2026
+End: Tue Feb  3 12:03:14 CET 2026
+=====================
+=== Running circuit-dj_indep_5_mqt.py.py ===
+Start: Tue Feb  3 12:03:14 CET 2026
+End: Tue Feb  3 12:03:22 CET 2026
+=====================
+=== Running circuit-dj_indep_7_mqt.py.py ===
+Start: Tue Feb  3 12:03:22 CET 2026
+End: Tue Feb  3 12:03:31 CET 2026
+=====================
+=== Running circuit-grover-noancilla_3_mqt.py.py ===
+Start: Tue Feb  3 12:03:31 CET 2026
+End: Tue Feb  3 12:03:38 CET 2026
+=====================
+=== Running circuit-grover-noancilla_4_mqt.py.py ===
+Start: Tue Feb  3 12:03:38 CET 2026
+End: Tue Feb  3 12:03:49 CET 2026
+=====================
+=== Running circuit-grover-v-chain_3_mqt.py.py ===
+Start: Tue Feb  3 12:03:49 CET 2026
+End: Tue Feb  3 12:03:57 CET 2026
+=====================
+=== Running circuit-grover-v-chain_4_mqt.py.py ===
+Start: Tue Feb  3 12:03:57 CET 2026
+End: Tue Feb  3 12:04:09 CET 2026
+=====================
+=== Running circuit-grover_3_vq.py.py ===
+Start: Tue Feb  3 12:04:09 CET 2026
+End: Tue Feb  3 12:04:17 CET 2026
+=====================
+=== Running circuit-grover_7_vq.py.py ===
+Start: Tue Feb  3 12:04:17 CET 2026
+End: Tue Feb  3 12:04:30 CET 2026
+=====================
+=== Running circuit-grover_9_vq.py.py ===
+Start: Tue Feb  3 12:04:30 CET 2026
+End: Tue Feb  3 12:04:44 CET 2026
+=====================
+=== Running circuit-grover_qcraft.py.py ===
+Start: Tue Feb  3 12:04:44 CET 2026
+End: Tue Feb  3 12:04:51 CET 2026
+=====================
+=== Running circuit-kickback_7_vq.py.py ===
+Start: Tue Feb  3 12:04:51 CET 2026
+End: Tue Feb  3 12:04:59 CET 2026
+=====================
+=== Running circuit-kickback_qcraft.py.py ===
+Start: Tue Feb  3 12:04:59 CET 2026
+End: Tue Feb  3 12:05:06 CET 2026
+=====================
+=== Running circuit-pe_2_vq.py.py ===
+Start: Tue Feb  3 12:05:06 CET 2026
+End: Tue Feb  3 12:05:14 CET 2026
+=====================
+=== Running circuit-pe_3_mqt.py.py ===
+Start: Tue Feb  3 12:05:14 CET 2026
+End: Tue Feb  3 12:05:21 CET 2026
+=====================
+=== Running circuit-pe_4_mqt.py.py ===
+Start: Tue Feb  3 12:05:21 CET 2026
+End: Tue Feb  3 12:05:29 CET 2026
+=====================
+=== Running circuit-pe_5_mqt.py.py ===
+Start: Tue Feb  3 12:05:29 CET 2026
+End: Tue Feb  3 12:05:38 CET 2026
+=====================
+=== Running circuit-pe_5_vq.py.py ===
+Start: Tue Feb  3 12:05:38 CET 2026
+End: Tue Feb  3 12:05:48 CET 2026
+=====================
+=== Running circuit-pe_6_mqt.py.py ===
+Start: Tue Feb  3 12:05:48 CET 2026
+End: Tue Feb  3 12:05:57 CET 2026
+=====================
+=== Running circuit-pe_6_vq.py.py ===
+Start: Tue Feb  3 12:05:58 CET 2026
+End: Tue Feb  3 12:06:08 CET 2026
+=====================
+=== Running circuit-pe_7_mqt.py.py ===
+Start: Tue Feb  3 12:06:08 CET 2026
+End: Tue Feb  3 12:06:19 CET 2026
+=====================
+=== Running circuit-phase_estimation_qcraft.py.py ===
+Start: Tue Feb  3 12:06:19 CET 2026
+End: Tue Feb  3 12:06:27 CET 2026
+=====================
+=== Running circuit-qaoa_6_vq.py.py ===
+Start: Tue Feb  3 12:06:27 CET 2026
+End: Tue Feb  3 12:06:34 CET 2026
+=====================
+=== Running circuit-qaoa_indep_3_mqt.py.py ===
+Start: Tue Feb  3 12:06:34 CET 2026
+End: Tue Feb  3 12:06:42 CET 2026
+=====================
+=== Running circuit-qaoa_indep_4_mqt.py.py ===
+Start: Tue Feb  3 12:06:42 CET 2026
+End: Tue Feb  3 12:06:51 CET 2026
+=====================
+=== Running circuit-qaoa_indep_5_mqt.py.py ===
+Start: Tue Feb  3 12:06:51 CET 2026
+End: Tue Feb  3 12:07:00 CET 2026
+=====================
+=== Running circuit-qaoa_indep_6_mqt.py.py ===
+Start: Tue Feb  3 12:07:00 CET 2026
+End: Tue Feb  3 12:07:09 CET 2026
+=====================
+=== Running circuit-qaoa_qcraft.py.py ===
+Start: Tue Feb  3 12:07:09 CET 2026
+End: Tue Feb  3 12:07:16 CET 2026
+=====================
+=== Running circuit-qft_2_mqt.py.py ===
+Start: Tue Feb  3 12:07:16 CET 2026
+End: Tue Feb  3 12:07:24 CET 2026
+=====================
+=== Running circuit-qft_3_mqt.py.py ===
+Start: Tue Feb  3 12:07:24 CET 2026
+End: Tue Feb  3 12:07:31 CET 2026
+=====================
+=== Running circuit-qft_3_vq.py.py ===
+Start: Tue Feb  3 12:07:31 CET 2026
+End: Tue Feb  3 12:07:39 CET 2026
+=====================
+=== Running circuit-qft_4_mqt.py.py ===
+Start: Tue Feb  3 12:07:39 CET 2026
+End: Tue Feb  3 12:07:47 CET 2026
+=====================
+=== Running circuit-qft_6_mqt.py.py ===
+Start: Tue Feb  3 12:07:47 CET 2026
+End: Tue Feb  3 12:07:57 CET 2026
+=====================
+=== Running circuit-qft_7_vq.py.py ===
+Start: Tue Feb  3 12:07:57 CET 2026
+End: Tue Feb  3 12:08:08 CET 2026
+=====================
+=== Running circuit-qft_qcraft.py.py ===
+Start: Tue Feb  3 12:08:08 CET 2026
+End: Tue Feb  3 12:08:16 CET 2026
+=====================
+=== Running circuit-qwalk-noancilla_3_mqt.py.py ===
+Start: Tue Feb  3 12:08:16 CET 2026
+End: Tue Feb  3 12:08:28 CET 2026
+=====================
+=== Running circuit-qwalk-v-chain_3_mqt.py.py ===
+Start: Tue Feb  3 12:08:28 CET 2026
+End: Tue Feb  3 12:08:40 CET 2026
+=====================
+=== Running circuit-qwalk-v-chain_5_mqt.py.py ===
+Start: Tue Feb  3 12:08:40 CET 2026
+End: Tue Feb  3 12:09:02 CET 2026
+=====================
+=== Running circuit-qwalk_qcraft.py.py ===
+Start: Tue Feb  3 12:09:02 CET 2026
+End: Tue Feb  3 12:09:12 CET 2026
+=====================
+=== Running circuit-reversible_5_adder_vq.py.py ===
+Start: Tue Feb  3 12:09:12 CET 2026
+End: Tue Feb  3 12:09:26 CET 2026
+=====================
+=== Running circuit-shor_mod15_mqt.py.py ===
+Start: Tue Feb  3 12:09:26 CET 2026
+End: Tue Feb  3 12:09:34 CET 2026
+=====================
+=== Running circuit-shor_mod21_mqt.py.py ===
+Start: Tue Feb  3 12:09:34 CET 2026
+End: Tue Feb  3 12:09:42 CET 2026
+=====================
+=== Running circuit-shor_qcraft.py.py ===
+Start: Tue Feb  3 12:09:42 CET 2026
+End: Tue Feb  3 12:09:50 CET 2026
+=====================
+=== Running circuit-simon_qcraft.py.py ===
+Start: Tue Feb  3 12:09:50 CET 2026
+End: Tue Feb  3 12:09:58 CET 2026
+=====================
+=== Running circuit-simon_vq.py.py ===
+Start: Tue Feb  3 12:09:58 CET 2026
+End: Tue Feb  3 12:10:05 CET 2026
+=====================
+=== Running circuit-su2_5_vq.py.py ===
+Start: Tue Feb  3 12:10:05 CET 2026
+End: Tue Feb  3 12:10:13 CET 2026
+=====================
+=== Running circuit-su2random_3_mqt.py.py ===
+Start: Tue Feb  3 12:10:13 CET 2026
+End: Tue Feb  3 12:10:21 CET 2026
+=====================
+=== Running circuit-su2random_4_mqt.py.py ===
+Start: Tue Feb  3 12:10:21 CET 2026
+End: Tue Feb  3 12:10:31 CET 2026
+=====================
+=== Running circuit-tsp_indep_4_mqt.py.py ===
+Start: Tue Feb  3 12:10:31 CET 2026
+End: Tue Feb  3 12:10:39 CET 2026
+=====================
+=== Running circuit-tsp_indep_5_mqt.py.py ===
+Start: Tue Feb  3 12:10:39 CET 2026
+End: Tue Feb  3 12:10:49 CET 2026
+=====================
+=== Running circuit-tsp_qcraft.py.py ===
+Start: Tue Feb  3 12:10:49 CET 2026
+End: Tue Feb  3 12:10:57 CET 2026
+=====================
+=== Running circuit-vqe_indep_3_mqt.py.py ===
+Start: Tue Feb  3 12:10:57 CET 2026
+End: Tue Feb  3 12:11:04 CET 2026
+=====================
+=== Running circuit-vqe_indep_4_mqt.py.py ===
+Start: Tue Feb  3 12:11:04 CET 2026
+End: Tue Feb  3 12:11:12 CET 2026
+=====================
+=== Running circuit-vqe_indep_5_mqt.py.py ===
+Start: Tue Feb  3 12:11:12 CET 2026
+End: Tue Feb  3 12:11:20 CET 2026
+=====================
+=== Running circuit-vqe_indep_6_mqt.py.py ===
+Start: Tue Feb  3 12:11:20 CET 2026
+End: Tue Feb  3 12:11:28 CET 2026
+=====================

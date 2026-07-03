@@ -1,0 +1,65 @@
+slurmstepd: info: Setting TMPDIR to /scratch/345973. Previous errors about TMPDIR can be discarded
+=== Running circuit-0.py ===
+Start: Tue Feb  3 13:00:03 CET 2026
+End: Tue Feb  3 13:00:13 CET 2026
+=====================
+=== Running circuit-1.py ===
+Start: Tue Feb  3 13:00:13 CET 2026
+End: Tue Feb  3 13:00:20 CET 2026
+=====================
+=== Running circuit-10.py ===
+Start: Tue Feb  3 13:00:20 CET 2026
+End: Tue Feb  3 13:00:41 CET 2026
+=====================
+=== Running circuit-11.py ===
+Start: Tue Feb  3 13:00:41 CET 2026
+End: Tue Feb  3 13:00:57 CET 2026
+=====================
+=== Running circuit-12.py ===
+Start: Tue Feb  3 13:00:57 CET 2026
+End: Tue Feb  3 13:01:14 CET 2026
+=====================
+=== Running circuit-13.py ===
+Start: Tue Feb  3 13:01:14 CET 2026
+End: Tue Feb  3 13:02:09 CET 2026
+=====================
+=== Running circuit-14.py ===
+Start: Tue Feb  3 13:02:09 CET 2026
+End: Tue Feb  3 13:02:30 CET 2026
+=====================
+=== Running circuit-15.py ===
+Start: Tue Feb  3 13:02:30 CET 2026
+End: Tue Feb  3 13:02:44 CET 2026
+=====================
+=== Running circuit-2.py ===
+Start: Tue Feb  3 13:02:44 CET 2026
+End: Tue Feb  3 13:02:54 CET 2026
+=====================
+=== Running circuit-3.py ===
+Start: Tue Feb  3 13:02:54 CET 2026
+End: Tue Feb  3 13:03:07 CET 2026
+=====================
+=== Running circuit-4.py ===
+Start: Tue Feb  3 13:03:07 CET 2026
+End: Tue Feb  3 13:03:24 CET 2026
+=====================
+=== Running circuit-5.py ===
+Start: Tue Feb  3 13:03:24 CET 2026
+End: Tue Feb  3 13:03:44 CET 2026
+=====================
+=== Running circuit-6.py ===
+Start: Tue Feb  3 13:03:44 CET 2026
+End: Tue Feb  3 13:03:58 CET 2026
+=====================
+=== Running circuit-7.py ===
+Start: Tue Feb  3 13:03:58 CET 2026
+End: Tue Feb  3 13:04:19 CET 2026
+=====================
+=== Running circuit-8.py ===
+Start: Tue Feb  3 13:04:19 CET 2026
+End: Tue Feb  3 13:04:43 CET 2026
+=====================
+=== Running circuit-9.py ===
+Start: Tue Feb  3 13:04:43 CET 2026
+End: Tue Feb  3 13:05:07 CET 2026
+=====================

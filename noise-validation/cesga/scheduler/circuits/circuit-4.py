@@ -1,0 +1,70 @@
+from qiskit import transpile
+from qiskit_aer import AerSimulator
+backend=AerSimulator()
+
+from qiskit.circuit.library import MCXGate, MCMT, XGate, YGate, ZGate
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+import numpy as np
+from numpy import pi
+qreg_q = QuantumRegister(23, 'q')
+creg_c = ClassicalRegister(23, 'c')
+circuit = QuantumCircuit(qreg_q, creg_c)
+shots = 10000
+# adder_n10_vq.py
+circuit.ccx(qreg_q[0+1], qreg_q[0+2], qreg_q[0+3])
+circuit.cx(qreg_q[0+1], qreg_q[0+2])
+circuit.ccx(qreg_q[0+4], qreg_q[0+5], qreg_q[0+6])
+circuit.cx(qreg_q[0+4], qreg_q[0+5])
+circuit.ccx(qreg_q[0+7], qreg_q[0+8], qreg_q[0+9])
+circuit.cx(qreg_q[0+7], qreg_q[0+8])
+circuit.ccx(qreg_q[0+0], qreg_q[0+2], qreg_q[0+3])
+circuit.ccx(qreg_q[0+3], qreg_q[0+5], qreg_q[0+6])
+circuit.ccx(qreg_q[0+6], qreg_q[0+8], qreg_q[0+9])
+circuit.cx(qreg_q[0+0], qreg_q[0+2])
+circuit.cx(qreg_q[0+3], qreg_q[0+5])
+circuit.cx(qreg_q[0+6], qreg_q[0+8])
+circuit.measure(qreg_q[0+0], creg_c[0+0])
+circuit.measure(qreg_q[0+1], creg_c[0+1])
+circuit.measure(qreg_q[0+2], creg_c[0+2])
+circuit.measure(qreg_q[0+3], creg_c[0+3])
+circuit.measure(qreg_q[0+4], creg_c[0+4])
+circuit.measure(qreg_q[0+5], creg_c[0+5])
+circuit.measure(qreg_q[0+6], creg_c[0+6])
+circuit.measure(qreg_q[0+7], creg_c[0+7])
+circuit.measure(qreg_q[0+8], creg_c[0+8])
+# adder_n13_vq.py
+circuit.ccx(qreg_q[10+1], qreg_q[10+2], qreg_q[10+3])
+circuit.cx(qreg_q[10+1], qreg_q[10+2])
+circuit.ccx(qreg_q[10+4], qreg_q[10+5], qreg_q[10+6])
+circuit.cx(qreg_q[10+4], qreg_q[10+5])
+circuit.ccx(qreg_q[10+7], qreg_q[10+8], qreg_q[10+9])
+circuit.cx(qreg_q[10+7], qreg_q[10+8])
+circuit.ccx(qreg_q[10+10], qreg_q[10+11], qreg_q[10+12])
+circuit.cx(qreg_q[10+10], qreg_q[10+11])
+circuit.ccx(qreg_q[10+0], qreg_q[10+2], qreg_q[10+3])
+circuit.ccx(qreg_q[10+3], qreg_q[10+5], qreg_q[10+6])
+circuit.ccx(qreg_q[10+6], qreg_q[10+8], qreg_q[10+9])
+circuit.ccx(qreg_q[10+9], qreg_q[10+11], qreg_q[10+12])
+circuit.cx(qreg_q[10+0], qreg_q[10+2])
+circuit.cx(qreg_q[10+3], qreg_q[10+5])
+circuit.cx(qreg_q[10+6], qreg_q[10+8])
+circuit.cx(qreg_q[10+9], qreg_q[10+11])
+circuit.measure(qreg_q[10+0], creg_c[10+0])
+circuit.measure(qreg_q[10+1], creg_c[10+1])
+circuit.measure(qreg_q[10+2], creg_c[10+2])
+circuit.measure(qreg_q[10+3], creg_c[10+3])
+circuit.measure(qreg_q[10+4], creg_c[10+4])
+circuit.measure(qreg_q[10+5], creg_c[10+5])
+circuit.measure(qreg_q[10+6], creg_c[10+6])
+circuit.measure(qreg_q[10+7], creg_c[10+7])
+circuit.measure(qreg_q[10+8], creg_c[10+8])
+circuit.measure(qreg_q[10+9], creg_c[10+9])
+circuit.measure(qreg_q[10+10], creg_c[10+10])
+circuit.measure(qreg_q[10+11], creg_c[10+11])
+circuit.measure(qreg_q[10+12], creg_c[10+12])
+
+
+c = transpile(circuit, backend, optimization_level=2)
+
+job = backend.run(c, shots=shots)
+print(job.result().get_counts())
